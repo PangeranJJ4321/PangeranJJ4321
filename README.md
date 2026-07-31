@@ -1,7 +1,10 @@
+<div align="center">
+  <img src="https://res.cloudinary.com/douoytv3i/image/upload/v1785507784/WhatsApp_Image_2026-07-31_at_22.21.03_kvnhkj.jpg" alt="Pangeran JJ Banner" width="100%" />
+</div>
+
 <div align="left">
 
 # 👋 Hi, I'm Pangeran Juhrifar Jafar
-
 ### 💻 Information Systems Student & Data Enthusiast
 
 [![Email](https://img.shields.io/badge/Email-pangeranjuhrifar%40gmail.com-red?style=flat-square&logo=gmail)](mailto:pangeranjuhrifar@gmail.com)
@@ -9,7 +12,6 @@
 <br/>
 
 ## 🚀 About Me
-
 ```
 🎯 Passionate about data, web development, and building useful things
 📚 Currently learning React, FastAPI, and PostgreSQL
@@ -56,14 +58,12 @@
 <br/>
 
 ## 📈 GitHub Stats
-
 <img src="https://github-readme-stats.vercel.app/api?username=PangeranJJ4321&show_icons=true&theme=default&hide_border=true" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PangeranJJ4321&layout=compact&theme=default&hide_border=true" height="165" />
 
 <br/>
 
 ## 🌱 Currently Working On
-
 Building full-stack applications with modern tech stack  
 Exploring data visualization and analytics  
 Contributing to open source projects
